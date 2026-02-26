@@ -1,0 +1,207 @@
+body {
+    background-color: lightgray;
+}
+
+.header {
+    background-color: bisque;
+    display: block;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 99;
+    border: 3px solid darkblue;
+    padding: 10px;
+}
+
+.header section {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-top: 1.5rem;
+    padding-bottom: 1.5rem;
+
+}
+
+h1 {
+    text-align: center;
+    color: darkgreen;
+    font-size: 50px;
+}
+
+img {
+    width: 150px;
+    height: 150px;
+}
+
+nav {
+    display: block;
+    top: 50px;
+    left: 500px;
+    right: 500px;
+    padding: 10px;
+    height: 25px;
+    background-color: lightblue;
+}
+
+nav section {
+    display: flex;
+    justify-content: space-between;
+    margin-left: 500px;
+    margin-right: 500px;
+    text-align: center;
+
+}
+
+a {
+    color: red;
+    text-decoration: none;
+}
+
+main h1 {
+    color: black;
+}
+
+main p {
+    color: blue;
+    text-align: center;
+    font-size: 20pt;
+    font-family: sans-serif;
+}
+
+div h1 {
+    display: block;
+    color: black;
+    text-align: center;
+
+}
+
+div img {
+    width: 350px;
+    height: 450px;
+
+}
+
+.imagens {
+    display: flex;
+    justify-content: space-between;
+    padding: 10px;
+    align-items: center;
+    margin-left: 250px;
+    margin-right: 250px;
+}
+
+.texto {
+    display: block;
+    color: black;
+    text-align: center;
+}
+
+.videosiframe {
+    display: flex;
+    justify-content: space-between;
+    padding: 10px;
+    align-items: center;
+    margin-left: 300px;
+    margin-right: 300px;
+}
+
+.tabelacontact {
+
+
+    width: 30%;
+    border-collapse: collapse;
+    margin-left: 200px;
+    margin-right: 200px;
+    margin: 0 auto;
+    font-family: sans-serif;
+    align-items: center;
+    text-align: center;
+    padding: 12px;
+}
+
+.tabelacontact td {
+    border: 3px solid red;
+    padding: 12px;
+    text-align: left;
+    border-style: dashed;
+    padding: 12px;
+
+
+}
+
+.tabelacontact th {
+    border: 3px solid red;
+    background-color: lightgray;
+    color: #333;
+    border-style: dashed;
+    padding: 12px;
+
+}
+
+.tabelacontact text-replace:hover {
+    background-color: #f5f5f5;
+}
+
+.siteconsulta {
+    position: relative;
+    display: block;
+    margin: 0 auto;
+    padding: 12px;
+    top: 50px;
+    width: 40%;
+    height: 150px;
+    background-color: yellow;
+}
+
+.siteconsulta p {
+    color: #333;
+    align-items: left;
+    text-align: left;
+    font-size: 20px;
+
+}
+
+.links a {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    color: darkred;
+    align-items: center;
+    bottom: 75px;
+    text-align: center;
+
+
+}
+
+.imagensfinal {
+    position: relative;
+    background-color: bisque;
+    display: flex;
+    z-index: 99;
+    top: 80px;
+    align-items: center;
+    justify-content: space-between;
+    padding-top: 1.5rem;
+    padding-bottom: 1.5rem;
+}
+
+
+.imagensfinal h1 {
+position: relative;
+    display: flex;
+    bottom: 10px;
+    color: #333;
+    font-size: 15pt;
+    text-align: center;
+    align-items: center;
+    font-family: comic sans MS;
+
+}
+
+.imagensfinal img {
+   position: relative;
+    display: flex;
+    width: 150px;
+    height: 150px;
+  
+}
